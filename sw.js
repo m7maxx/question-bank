@@ -3,7 +3,7 @@
    makes the app fully offline. Updates: a new sw.js activates immediately
    (skipWaiting + clients.claim); index.html is refreshed in the background on
    every navigation, so the next open shows a changed build. */
-var BUILD = '2026-12-09.1';
+var BUILD = '2026-12-09.2';
 var CACHE = 'question-bank-' + BUILD;
 var SHELL = [
   './',
